@@ -1,5 +1,8 @@
 # Nayro 3.0 Portfolio Website
 
+The site is running live at:
+https://nmscore.github.io/nayroportfolio3.0/.
+
 ## Overview
 
 Nayro 3.0 is a personal portfolio website developed to showcase my academic journey, technical skills, projects, certifications, goals, and contact information.
