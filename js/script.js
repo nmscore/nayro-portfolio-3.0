@@ -71,13 +71,13 @@ else
 
 let index = 0;
 
-heading.innerText = "";
+heading.textContent = "";
 
 function typeWriter()
 {
     if(index < text.length)
     {
-        heading.innerText += text.charAt(index);
+        heading.textContent = text.slice(0, index + 1);
 
         index++;
 
@@ -93,7 +93,7 @@ typeWriter();
 // =====================
 
 let cards = document.querySelectorAll(
-".project-card, .goal-card, .certificate-card, .contact-card"
+".project-card, .goal-card, .certificate-card, .experience-card, .leadership-card, .achievement-card, .contact-card"
 );
 
 window.addEventListener("scroll", function()
